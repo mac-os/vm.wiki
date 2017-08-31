@@ -46,3 +46,13 @@
 [Solidworks 2016](http://pan.baidu.com/share/link?shareid=233852616&uk=1664379660#list/path=%2F)
 
 [Solidworks 2015](http://pan.baidu.com/share/link?shareid=3346683124&uk=2634817113#list/path=%2F)
+
+[vRealize-Operations-Manager-Appliance-6.2.1.3774215](http://pan.baidu.com/share/link?shareid=100057694&uk=3355815834&fid=1057368127071640
+
+[VMware vSphere 6.5 Enterprise](http://pan.baidu.com/share/link?shareid=2077725178&uk=1929651177#list/path=%2F
+
+[Visual Studio 2013](http://pan.baidu.com/share/link?shareid=3473698947&uk=3241035228#list/path=%2FVisual%20Studio%202013
+
+[Visual Studio 2015](http://pan.baidu.com/share/link?shareid=3995180965&uk=1665054656#list/path=%2F
+
+[SQL Server 2016](http://pan.baidu.com/share/link?shareid=1735897137&uk=440032102#list/path=%2F
