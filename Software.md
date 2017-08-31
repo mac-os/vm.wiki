@@ -1,4 +1,4 @@
-链接失效或其他问题，[克在这里反馈](https://github.com/mac-os/vm/issues/2)
+链接失效或其他问题，[可在这里反馈](https://github.com/mac-os/vm/issues/2)
 
 [Mathematica](http://pan.baidu.com/share/link?shareid=2805222811&uk=774105978#list/path=%2F)
 
