@@ -33,3 +33,16 @@
 
 [macOS CDR](http://pan.baidu.com/s/1jIaIeTg#list/path=%2FProxmox%2FOS%20X%2FCDR)
 
+[Adobe CC 2017](http://pan.baidu.com/share/link?shareid=280999862&uk=3930364456#list/path=%2F)
+
+[3DMAX 2017](http://pan.baidu.com/share/link?shareid=709384336&uk=151129712&fid=470499382987823)
+
+[AutoCAD 2017](http://pan.baidu.com/share/link?shareid=4114795902&uk=1194706006#list/path=%2F)
+
+[Siemens NX11.0](http://pan.baidu.com/share/link?shareid=406447246&uk=2151021468#list/path=%2F)
+
+[Solidworks 2017](http://pan.baidu.com/share/link?shareid=126208619&uk=1194485440#list/path=%2Fsolidworks2017)
+
+[Solidworks 2016](http://pan.baidu.com/share/link?shareid=233852616&uk=1664379660#list/path=%2F)
+
+[Solidworks 2015](http://pan.baidu.com/share/link?shareid=3346683124&uk=2634817113#list/path=%2F)
